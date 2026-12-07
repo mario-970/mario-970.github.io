@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "算子日报 · 2026-11-09"
+title: "大模型技术日报 · 2026-11-09"
 permalink: /operator-daily/2026-11-09/
 date: 2026-11-09 23:59:00 +0800
-tags: [算子日报]
+tags: [大模型技术日报]
 ---
 
 > 每日汇总：CUDA 开源仓 Release Notes（算子）、芯片动态、arXiv 算子内核论文。

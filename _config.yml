@@ -7,7 +7,7 @@ navigation:
     url: /
   - name: PTX 专栏
     url: /ptx/
-  - name: 算子日报
+  - name: 大模型技术日报
     url: /operator-daily/
 
 paginate: 8
